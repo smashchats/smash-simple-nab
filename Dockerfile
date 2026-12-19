@@ -1,4 +1,4 @@
-FROM node:22.12 AS npm
+FROM node:22.24 AS npm
 
 WORKDIR /app
 
